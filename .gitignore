@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+# ===== STM32 / Keil / CubeIDE =====
+Debug/
+Release/
+Objects/
+Listings/
+*.bin
+*.axf
+*.lst
+*.crf
+*.dep
+*.uvguix.*
+*.ioc.user
+*.ioc.backup
+.settings/
+.metadata/
+.vscode/
